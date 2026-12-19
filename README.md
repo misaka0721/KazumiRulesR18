@@ -1,6 +1,6 @@
 # KazumiRulesR18
 
-自用 Kazumi 自定义规则仓库（兼容 Kazumi API Level 9，规则仓库结构参考 [Predidit/KazumiRules](https://github.com/Predidit/KazumiRules)）。
+自用 Kazumi R18 自定义规则仓库，收录多个里番站点规则（兼容 API Level 9，结构参考 [Predidit/KazumiRules](https://github.com/Predidit/KazumiRules)）。
 
 ## 使用方法
 
