@@ -1,11 +1,11 @@
 [
   {
     "name": "1hani",
-    "version": "1.0",
+    "version": "1.1",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "misaka0721",
-    "lastUpdate": 1794724825000
+    "lastUpdate": 1797666968000
   },
   {
     "name": "91dongman",
@@ -17,27 +17,27 @@
   },
   {
     "name": "hanime1",
-    "version": "1.0",
+    "version": "1.1",
     "useNativePlayer": true,
     "antiCrawlerEnabled": true,
     "author": "misaka0721",
-    "lastUpdate": 1794723392000
+    "lastUpdate": 1797666972000
   },
   {
     "name": "hanimeone",
-    "version": "1.0",
+    "version": "1.1",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "misaka0721",
-    "lastUpdate": 1794723392000
+    "lastUpdate": 1797666974000
   },
   {
     "name": "hstream",
-    "version": "1.0",
+    "version": "1.1",
     "useNativePlayer": true,
     "antiCrawlerEnabled": false,
     "author": "misaka0721",
-    "lastUpdate": 1794723392000
+    "lastUpdate": 1797666975000
   },
   {
     "name": "kanav",
